@@ -1,0 +1,2 @@
+# Keep setup files byte-exact so SHA256SUMS.txt matches (.cmd needs CRLF, .command needs LF).
+Pebble-Setup.* -text
