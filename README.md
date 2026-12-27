@@ -16,10 +16,14 @@ The extension's setup screen links here and picks the right file for you.
 
 ## Run it
 
+- **macOS (recommended — no Gatekeeper popup):** open Terminal (`⌘ Space`, type `Terminal`, press Enter) and run:
+  ```bash
+  curl -fsSL https://github.com/oshyam/pebble-localLLM-release/releases/latest/download/Pebble-Setup.command -o /tmp/pebble-setup.sh && sh /tmp/pebble-setup.sh && rm /tmp/pebble-setup.sh
+  ```
+  If you downloaded `Pebble-Setup.command` directly instead and macOS blocks it, click **Done** →
+  **System Settings → Privacy & Security → Open Anyway**, or run `sh ~/Downloads/Pebble-Setup.command`.
 - **Windows:** open `Pebble-Setup.cmd`. If Chrome warns, choose *Keep*; if Windows SmartScreen asks, choose
   *More info → Run anyway*.
-- **macOS:** right-click `Pebble-Setup.command` → *Open* → *Open*. If macOS says it cannot be executed, run it from
-  Terminal instead: `sh ~/Downloads/Pebble-Setup.command`
 
 Wait for "Done!", then go back to Chrome. Pebble continues by itself.
 
@@ -42,8 +46,14 @@ Run the file with `--uninstall`, then remove the extension in Chrome. Chats and 
 delete the `LocalLLM-chat` folder to remove them too.
 
 ```bash
-Pebble-Setup.cmd --uninstall                 # Windows (Command Prompt, in your Downloads folder)
-sh ~/Downloads/Pebble-Setup.command --uninstall   # macOS
+# Windows (Command Prompt, in your Downloads folder)
+Pebble-Setup.cmd --uninstall
+
+# macOS (no downloaded file needed)
+curl -fsSL https://github.com/oshyam/pebble-localLLM-release/releases/latest/download/Pebble-Setup.command -o /tmp/pebble-setup.sh && sh /tmp/pebble-setup.sh --uninstall && rm /tmp/pebble-setup.sh
+
+# macOS (if you kept the downloaded file)
+sh ~/Downloads/Pebble-Setup.command --uninstall
 ```
 
 ## Verify your download
