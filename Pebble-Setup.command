@@ -1,6 +1,6 @@
 #!/bin/sh
 set -e
-EXTENSION_IDS='eknfgaomljihnfkfkgfpceogcomhjclb'
+EXTENSION_IDS='eknfgaomljihnfkfkgfpceogcomhjclb,cjcijnacfonnmdjejdandpjdagioembl'
 DATA_DIR="${LOCALLLM_DATA_DIR:-$HOME/Library/Application Support/LocalLLM-chat}"
 RUNTIME="$DATA_DIR/runtime"
 NODE_EXE="$RUNTIME/node"
