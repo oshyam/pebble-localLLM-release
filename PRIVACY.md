@@ -1,6 +1,6 @@
 # Privacy Policy — Pebble: Local LLM Chat
 
-_Last updated: December 24, 2026_
+_Last updated: December 28, 2026_
 
 Pebble is a Chrome extension plus a companion runtime that runs AI models on your own computer. It is built so that
 your data stays on your device.
@@ -47,4 +47,4 @@ Run the setup file with `--uninstall`, remove the extension in Chrome, and delet
 
 ## Contact
 
-myworkplaceservice+reportpebblelocalLLM@gmail.com
+cadets.preload0v@icloud.com

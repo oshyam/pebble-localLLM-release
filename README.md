@@ -70,6 +70,11 @@ in them as gzip + base64 data.
 
 See [PRIVACY.md](PRIVACY.md).
 
+## Contributing and security
+
+Found a bug or have an idea? See [CONTRIBUTING.md](.github/CONTRIBUTING.md). Report security problems privately
+using [SECURITY.md](.github/SECURITY.md). Everyone taking part follows the [Code of Conduct](.github/CODE_OF_CONDUCT.md).
+
 ## License
 
 [MIT](LICENSE)
